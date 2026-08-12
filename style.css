@@ -1,0 +1,439 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    color: #333;
+    line-height: 1.6;
+}
+img{
+    width: 100%;
+    display: block;
+}
+.btn{
+    background: #0b4a6f;
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    border-radius: 30px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+section{
+    padding: 60px 8%;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #f0f4fa;
+}
+.logo{
+    font-size: 24px;
+    font-weight: 800;
+    color: #0b4a6f;
+}
+.navbar nav {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.navbar nav a{
+    font-size: 14px;
+    color: #0066FF;
+    text-decoration: none;
+    padding: 8px 10px;
+}
+.hero{
+    position: relative;
+}
+.hero-bg{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+}
+.hero-content{
+    position: absolute;
+    top: 50%;
+    right: 10%;
+    transform: translateY(-50%);
+    background: #e6f0f7;
+    padding: 40px;
+    border-radius: 8px;
+    max-width: 400px;
+}
+.hero-content .tag{
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+.hero-content h1{
+    font-size: 36px;
+    color: #0b4a6f;
+    margin: 10px 0;
+}
+.hero-content p{
+    margin-bottom: 20px;
+    color: #555;
+}
+.features{
+    display: flex;
+    justify-content: space-around;
+    background: #f0f4fa;
+    padding: 30px 8%;
+}
+.features-item{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.features-item img{
+    width: 40px;
+}
+.features-item h4{
+    margin-bottom: 4px;
+}
+.collection{
+    text-align: center;
+}
+.collection h2{
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+.collection-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+.rounded-left{
+    border-radius: 80px 8px 8px 8px;
+}
+.rounded-right{
+     border-radius: 80px 8px 8px 8px;
+}
+.beautify{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    background: #f0f4fa;
+    align-items: center;
+}
+.beautify-img{
+    position: relative;
+}
+.circle-bg{
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    background: #e6f0f7;
+    border-radius: 50%;
+    right: -20px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 0;
+}
+.beautify-img img{
+    position: relative;
+    z-index: 1;
+    border-radius: 20px;
+    max-width: 100%;
+}
+.browse{
+    text-align: center;
+}
+.browser-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+.browser-item h4{
+    margin-top: 15px;
+}
+.steps{
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+}
+.step{
+    position: relative;
+    padding: 20px;
+    text-align: center;
+}
+.step-number{
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #000;
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+.newsletter{
+    background: #f0f4fa;
+    text-align: center;
+}
+.newsletter form{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.newsletter input{
+    padding: 14px;
+    width: 300px;
+    max-width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 4px 0 0 4px;
+}
+.newsletter button{
+    background: #0b4a6f;
+    color: white;
+    border: none;
+    padding: 0 30px;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    height: 44px;
+}
+footer{
+    background: #0b4a6f;
+    color: white;
+    padding: 50px 8%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    align-items: start;
+}
+
+footer h4{
+    font-size: 16px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+footer ul{
+    list-style: none;
+}
+
+footer ul li{
+    margin-bottom: 12px;
+}
+
+footer ul li a{
+    color: #e6f0f7;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+footer ul li a:hover{
+    color: #fff;
+}
+
+footer .footer-section{
+    display: flex;
+    flex-direction: column;
+}
+
+footer .footer-logo{
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+footer .footer-section p{
+    font-size: 14px;
+    line-height: 1.6;
+    color: #e6f0f7;
+    margin-bottom: 15px;
+}
+
+footer .footer-content{
+    display: flex;
+    gap: 40px;
+    grid-column: 1 / -1;
+    width: 100%;
+}
+
+footer .footer-about{
+    flex: 1;
+}
+
+footer .footer-about h4{
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+footer .footer-about p{
+    font-size: 14px;
+    color: #e6f0f7;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+footer .footer-about h5{
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+footer .footer-instagram{
+    flex: 1;
+}
+
+footer .footer-instagram h4{
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+footer .insta-grid{
+    display: flex;
+    gap: 10px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
+
+footer .insta-grid img{
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+/* Responsive rules */
+/* Desktop View (1200px and above) */
+@media (min-width: 1200px){
+    section{padding: 60px 8%}
+    .collection-grid{grid-template-columns: repeat(3, 1fr)}
+    .browser-grid{grid-template-columns: repeat(3, 1fr)}
+    footer{grid-template-columns: repeat(4, 1fr)}
+    .beautify{grid-template-columns: 1fr 1fr}
+}
+
+/* Tablet View (769px to 1199px) */
+@media (min-width: 769px) and (max-width: 1199px){
+    section{padding: 50px 6%}
+    .hero-bg{height: 420px}
+    .hero-content{right: 5%; max-width: 360px}
+    .collection-grid{grid-template-columns: repeat(2, 1fr); gap: 20px}
+    .browser-grid{grid-template-columns: repeat(2, 1fr); gap: 20px}
+    .beautify{grid-template-columns: 1fr 1fr; gap: 30px}
+    .steps{gap: 15px}
+    .step{padding: 15px}
+    footer{grid-template-columns: repeat(2, 1fr); gap: 30px; padding: 40px 6%}
+    footer .footer-content{gap: 30px}
+    .newsletter input{width: 250px}
+}
+
+/* Mobile View (up to 768px) */
+@media (max-width: 768px){
+    section{padding: 40px 5%}
+    .navbar{padding: 15px}
+    .navbar nav{flex-wrap: wrap; gap: 10px}
+    .logo{font-size: 20px}
+    .navbar nav a{font-size: 12px}
+    
+    .hero{padding: 0}
+    .hero-bg{height: 300px}
+    .hero-content{position: static; transform: none; background: transparent; padding: 20px 0; max-width: none}
+    .hero-content h1{font-size: 28px}
+    .hero-content p{font-size: 13px}
+    
+    .features{display: block; padding: 30px 5%; background: #f0f4fa}
+    .features-item{display: flex; gap: 12px; align-items: flex-start; margin-bottom: 20px}
+    .features-item img{width: 35px; flex-shrink: 0}
+    .features-item h4{font-size: 14px}
+    
+    .collection{padding: 40px 5%}
+    .collection h2{font-size: 22px}
+    .collection-grid{grid-template-columns: 1fr; gap: 15px; margin-top: 20px}
+    
+    .beautify{grid-template-columns: 1fr; gap: 20px; padding: 40px 5%; background: #f0f4fa}
+    .beautify-img{margin-bottom: 10px}
+    .circle-bg{width: 150px; height: 150px; right: -10px}
+    
+    .browse{padding: 40px 5%}
+    .browse h2{font-size: 22px}
+    .browser-grid{grid-template-columns: repeat(2, 1fr); gap: 15px; margin-top: 20px}
+    .browser-item h4{font-size: 13px; margin-top: 10px}
+    
+    .steps{flex-direction: column; gap: 20px; padding: 40px 5%}
+    .step{padding: 15px; position: relative}
+    .step-number{width: 35px; height: 35px; font-size: 14px}
+    .step h4{font-size: 14px}
+    .step p{font-size: 13px}
+    
+    .newsletter{padding: 40px 5%; background: #f0f4fa}
+    .newsletter h2{font-size: 22px}
+    .newsletter p{font-size: 13px}
+    .newsletter form{flex-direction: column; align-items: center; gap: 10px}
+    .newsletter input{width: 100%; max-width: 300px; border-radius: 4px}
+    .newsletter button{width: 100%; max-width: 300px; border-radius: 4px}
+    
+    footer{grid-template-columns: 1fr; gap: 20px; padding: 30px 5%}
+    footer .footer-content{flex-direction: column; gap: 20px}
+    footer h4{font-size: 16px; margin-bottom: 15px}
+    footer .footer-instagram h4{font-size: 16px}
+    footer .insta-grid{gap: 8px}
+    footer .insta-grid img{width: 70px; height: 70px}
+}
+
+/* Small Mobile View (up to 480px) */
+@media (max-width: 480px){
+    section{padding: 30px 4%}
+    .navbar{flex-direction: column; gap: 10px; padding: 10px}
+    .logo{font-size: 18px}
+    .navbar nav{gap: 8px; justify-content: center}
+    .navbar nav a{font-size: 11px; padding: 5px 8px}
+    
+    .hero-bg{height: 250px}
+    .hero-content h1{font-size: 22px; margin: 8px 0}
+    .hero-content p{font-size: 12px; margin-bottom: 15px}
+    .btn{padding: 10px 16px; font-size: 12px; margin-top: 10px}
+    
+    .features-item{gap: 10px; margin-bottom: 15px}
+    .features-item img{width: 30px}
+    .features-item h4{font-size: 13px}
+    .features-item p{font-size: 12px}
+    
+    .collection h2{font-size: 18px}
+    .collection-grid{gap: 10px}
+    
+    .beautify h2{font-size: 18px}
+    .beautify p{font-size: 12px}
+    .circle-bg{width: 120px; height: 120px}
+    
+    .browse h2{font-size: 18px}
+    .browser-grid{grid-template-columns: 1fr; gap: 10px}
+    .browser-item h4{font-size: 12px; margin-top: 8px}
+    .browser-item p{font-size: 11px}
+    
+    .step{padding: 12px}
+    .step-number{width: 32px; height: 32px; font-size: 13px}
+    .step h4{font-size: 12px}
+    .step p{font-size: 11px}
+    
+    .newsletter h2{font-size: 18px}
+    .newsletter p{font-size: 12px}
+    .newsletter input{width: 100%; padding: 12px; font-size: 12px}
+    .newsletter button{padding: 0 20px; height: 40px; font-size: 12px}
+    
+    footer{padding: 20px 4%; gap: 15px}
+    footer h4{font-size: 14px; margin-bottom: 10px}
+    footer .insta-grid img{width: 60px; height: 60px}
+}
